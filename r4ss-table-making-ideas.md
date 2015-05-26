@@ -1,4 +1,4 @@
-# This is a place to brainstorm design ideas and requirements for table-making functions that can be added to r4ss.
+# Page for brainstorming ideas for table-making functions
 
 ## Existing code (as of 5/26/15) includes the following:
 
@@ -17,3 +17,4 @@ Designed to facilitate output for inclusion in LaTeX documents via xtable.
 
 
 ## Ideas for next steps and future changes
+To be added.
