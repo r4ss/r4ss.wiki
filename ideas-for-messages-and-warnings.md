@@ -1,0 +1,16 @@
+This wiki page is a place to brainstorm ideas for future changes to the messages and warnings output by r4ss.
+The initial text here is copied from discussion about Issue #79.
+
+### warnings
+warnings like the one in SSplotBiology for models with empirical weight-at-age saying that growth plots probably don't make sense should be included in the caption for those plots using something like
+
+    if(wtatage_switch){
+      caption <- paste(caption, wtatage_warning)
+    }
+We could also have those plots skipped but then it would be good to add something to the HTML (perhaps a empty plot with caption) noting why they aren't present. A generic warning at the top of the function was a lazy shortcut that I took.
+
+### debugging notes
+statements about which plots have been produced are useful for debugging functions that crash but if the function crashes, you don't get the HTML so while it might be worthwhile to write this to a file, there's probably no use in saving it in a format suited for HTML viewing.
+
+### informative info
+useful output from things like the recruitment bias adjustment and Francis tuning functions are already available in the figure captions but could perhaps be written to a text file or some more easily accessible format as well.
