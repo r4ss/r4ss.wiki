@@ -13,4 +13,5 @@ We could also have those plots skipped but then it would be good to add somethin
 statements about which plots have been produced are useful for debugging functions that crash but if the function crashes, you don't get the HTML so while it might be worthwhile to write this to a file, there's probably no use in saving it in a format suited for HTML viewing.
 
 ### informative info
-useful output from things like the recruitment bias adjustment and Francis tuning functions are already available in the figure captions but could perhaps be written to a text file or some more easily accessible format as well.
+* useful output from things like the recruitment bias adjustment and Francis tuning functions are already available in the figure captions but could perhaps be written to a text file or some more easily accessible format as well.
+* three options exist in ``R``: (1) ``message()``, (2) ``warning()``, and (3) ``stop()``. Obviously, (3) will stop everything and is only recommended for fatal errors. I would think that most of what we are talking about falls into (2), where users can set ``option(warn = -1)`` if they want to suppress all warnings that are not controlled by the ``verbose`` argument.
