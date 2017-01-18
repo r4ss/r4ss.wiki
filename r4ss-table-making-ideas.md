@@ -15,6 +15,10 @@ Function by @kellijohnson (shared by email)
 "Generate a table of derived quantities and likelihood components across model runs."
 Designed to facilitate output for inclusion in LaTeX documents via xtable.
 
+## New contributions from Melissa Monk
+Code associated with new stock assessment template includes various functions for making tables
+https://github.com/melmonk/StockAssessment_template/blob/master/Rcode/Exec_summary_figs_tables.R
+there may be some benefit in integrating these functions into r4ss package so that folks using Word can make use of them without running the rest of the template-related code.
 
 ## Ideas for next steps and future changes
 To be added.
