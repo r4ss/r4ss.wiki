@@ -37,10 +37,10 @@ FIT_LEN_COMPS                | $len_comp_fit_table
 FIT_AGE_COMPS                | $age_comp_fit_table
 FIT_SIZE_COMPS               | $size_comp_fit_table
 OVERALL_COMPS                | NA
-LEN_SELEX                    | $sizeselex
-RETENTION                    | NA
-KEEPERS                      | NA
-DEADFISH                     | NA
+LEN_SELEX                    | $sizeselex (Factor=="Lsel")
+RETENTION                    | $sizeselex (Factor=="Ret")
+KEEPERS                      | $sizeselex (Factor=="Keep")
+DEADFISH                     | $sizeselex (Factor=="Dead")
 AGE_SELEX                    | $ageselex
 ENVIRONMENTAL_DATA           | NA
 TAG_Recapture                | $tagrelease
