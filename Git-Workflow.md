@@ -5,6 +5,6 @@ Initial suggestion for guiding principles as posted to [issue #77](https://githu
 * Be welcoming to suggestions and contributions in many forms (including to this list of principles).
 * Allow anyone contributing a new function to be lead author of that function and manage future edits and retain some control over the coding style and aesthetics of any figures that are created.
 * Encourage contributors to follow Hadley Wickham's R style guide: http://adv-r.had.co.nz/Style.html. Most of the existing code generally follows this style with the exception of the object names, which are a mess.
-* Encourage the use of branches and pull-requests but not let confusion about that process stand in the way of progress especially when a simple change to the trunk is not likely to break anything important.
+* Encourage the use of branches, forks, and pull-requests but not let confusion about that process stand in the way of progress especially when a simple change to the trunk is not likely to break anything important.
 
 A revision to the final item based on more recent practice would be to default to have straightforward changes pushed to the "development" branch where they can be tested and reviewed before merging into the trunk.
