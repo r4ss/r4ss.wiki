@@ -7,4 +7,7 @@ Initial suggestion for guiding principles as posted to [issue #77](https://githu
 * Encourage contributors to follow Hadley Wickham's R style guide: http://adv-r.had.co.nz/Style.html. Most of the existing code generally follows this style with the exception of the object names, which are a mess.
 * Encourage the use of branches, forks, and pull-requests but not let confusion about that process stand in the way of progress especially when a simple change to the trunk is not likely to break anything important.
 
-A revision to the final item based on more recent practice would be to default to have straightforward changes pushed to the "development" branch where they can be tested and reviewed before merging into the trunk.
+Revisions based on more recent practices:
+
+* Default to have straightforward changes pushed to the "development" branch where they can be tested and reviewed before merging into the trunk (i.e., master branch).
+* Contributors should run ```devtools::document()``` and then ```devtools::check()``` before issuing pull requests. This will ensure that the documentation remains more consistent with the code and will help catch potential issues due to changes by a contributor earlier rather than later.
