@@ -1,5 +1,5 @@
 This wiki page is a place to brainstorm ideas for future changes to the messages and warnings output by r4ss.
-The initial text here is copied from discussion about Issue #79.
+The initial text here is copied from discussion about [Issue #79](https://github.com/r4ss/r4ss/issues/79).
 
 ### warnings
 warnings like the one in SSplotBiology for models with empirical weight-at-age saying that growth plots probably don't make sense should be included in the caption for those plots using something like
