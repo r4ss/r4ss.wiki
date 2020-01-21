@@ -33,6 +33,9 @@ DISCARD_SPECIFICATION        | $discard_spec
 DISCARD_OUTPUT               | $discard
 DISCARD_MORT                 | NA
 MEAN_BODY_WT                 | $mean_body_wt
+MEAN_SIZE_TIMESERIES         | $growthseries
+AGE_LENGTH_KEY               | $ALK
+AGE_AGE_KEY                  | $AAK
 FIT_LEN_COMPS                | $len_comp_fit_table
 FIT_AGE_COMPS                | $age_comp_fit_table
 FIT_SIZE_COMPS               | $size_comp_fit_table
