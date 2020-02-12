@@ -11,6 +11,7 @@ Revisions based on more recent practices:
 
 * Default to have straightforward changes pushed to the "development" branch where they can be tested and reviewed before merging into the trunk (i.e., master branch).
 * Contributors should run ```devtools::document()``` and then ```devtools::check()``` before issuing pull requests. This will ensure that the documentation remains more consistent with the code and will help catch potential issues due to changes by a contributor earlier rather than later.
+* We should wait until the tests have been completed on Travis-CI before merging any pull requests.
 
 Minor details
 
