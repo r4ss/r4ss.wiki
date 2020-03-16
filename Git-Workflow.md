@@ -16,3 +16,7 @@ Revisions based on more recent practices:
 Minor details
 
 * Commit messages should consider following the following format: https://github.com/nwfsc-assess/PacFIN.Utilities/wiki/Convention-for-commit-messages
+
+Releases
+
+* CRAN releases of r4ss should follow (at least approximately) this checklist https://github.com/ss3sim/ss3sim/wiki/cran-checklist (which could be pasted into the GitHub Project https://github.com/r4ss/r4ss/projects/1 or a new issue)
