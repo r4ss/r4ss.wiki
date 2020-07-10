@@ -1,4 +1,4 @@
-This table is in progress. It this is a continuation of a small beginning in issue #216, further inspired by request for missing sections that aren't being read. Hopefully this table will help ensure that all elements of Report.sso get read by SS_output and perhaps also lead to more consistent naming conventions in r4ss (as noted in issue #141).
+This table is in progress. It this is a continuation of a small beginning in issue [#216](https://github.com/r4ss/r4ss/issues/216), further inspired by request for missing sections that aren't being read. Hopefully this table will help ensure that all elements of Report.sso get read by SS_output and perhaps also lead to more consistent naming conventions in r4ss (as noted in issue [#141](https://github.com/r4ss/r4ss/issues/216)).
 
 Report.sso keyword           | Objects in list created by SS_output function in r4ss
 --                           | --
