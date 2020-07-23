@@ -19,12 +19,6 @@ TIME_SERIES                  | $timeseries
 SPR_series                   | $sprseries
 Kobe_Plot                    | $Kobe (also $Kobe_warn and $Kobe_MSY_basis for info from header of this table)
 SPAWN_RECRUIT                | $recruit
-Spawning_Biomass_Report_1    | $Dynamic_Bzero2
-NUMBERS_AT_AGE_Annual_1      | $natage_annual_1_no_fishery 
-Z_AT_AGE_Annual_1            | $M_at_age
-Spawning_Biomass_Report_2    | $Dynamic_Bzero1
-NUMBERS_AT_AGE_Annual_2      | $natage_annual_2_with_fishery 
-Z_AT_AGE_Annual_2            | $Z_at_age
 INDEX_1                      | NA
 INDEX_2                      | $cpue
 INDEX_3                      | NA
@@ -57,4 +51,10 @@ SPR/YPR_PROFILE              | $equil_yield
 ACTUAL_SELECTIVITY_MSY       | NA
 KNIFE_AGE_SELECTIVITY_MSY    | NA
 SLOT_AGE_SELECTIVITY_MSY     | NA
-Dynamic_Bzero                | $Dynamic_Bzero 
+Dynamic_Bzero (header for sections below)  | $Dynamic_Bzero 
+Spawning_Biomass_Report_1    | included in $Dynamic_Bzero
+NUMBERS_AT_AGE_Annual_1      | $natage_annual_1_no_fishery 
+Z_AT_AGE_Annual_1            | $M_at_age
+Spawning_Biomass_Report_2    | included in $Dynamic_Bzero
+NUMBERS_AT_AGE_Annual_2      | $natage_annual_2_with_fishery 
+Z_AT_AGE_Annual_2            | $Z_at_age
